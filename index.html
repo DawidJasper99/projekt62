@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabliceZad2</title>
+    <style>
+        body{
+            font-family: helvetica;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        #kontener{
+            background-color: rgba(206, 206, 206, 0.562);
+            width: fit-content;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body onload="wyswietlanie()">
+
+    <div id="kontener">
+
+    </div>
+
+    <script>
+        let marki = [
+        "BMW",
+        "Audi",
+        "Mercedes",
+        "Dacia",
+        "Opel",
+        "VW",
+        "samochud"
+        ];
+
+        let container = document.getElementById('kontener');
+
+        function wyswietlanie() {
+
+            container.innerHTML += `<p>Pierwsza pozycja: ${marki[0]}</p>`;
+
+            container.innerHTML += `<p>Liczba elementów: ${marki.length}</p>`;
+
+            container.innerHTML += `<p>Pierwsza i druga: ${marki[0]}, ${marki[1]}</p><hr>`;
+
+            container.innerHTML += `<p>Wszystkie elementy:</p>`;
+
+            for(let i = 0; i < marki.length; i++) {
+                container.innerHTML += `<p>${marki[i]}</p>`;
+            };
+        };
+    </script>
+</body>
+</html>
